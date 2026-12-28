@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "status": "confirmed",
+  "device": "general",
+  "checkedVersion": "v001",
+  "sources": [
+    {
+      "id": "user-spec",
+      "kind": "approved",
+      "source": "docs/KNOWLEDGE.md",
+      "section": "Vision & User Quote",
+      "scope": "Desktop and mobile 8x8 Othello play, Egaroucid WASM brilliant evaluation, multi-ply ghost-disc preview, curated brilliant setups (Stoner Trap, Wedge, Wipeout/Parity), and brilliant classics",
+      "reason": "User confirmed standalone othello-brilliant app aligning with othello-master UI across desktop and mobile",
+      "version": "v001"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "play-and-eval",
+      "name": "Play vs Brilliant Othello AI and evaluate ghost lines",
+      "sources": ["user-spec"],
+      "environments": [
+        {
+          "id": "desktop",
+          "level": "primary",
+          "mobile": false,
+          "inputs": ["mouse", "keyboard"],
+          "hardware": [],
+          "orientation": "landscape",
+          "css": { "min": [1024, 700], "sample": [1280, 800], "max": [1920, 1200] },
+          "dpr": [1, 2],
+          "minimum": "Full-height 8x8 Othello board on left, right control rail with eval brilliant selector and multi-ply ghost-disc preview",
+          "fallback": "Responsive single-column stack on narrower windows",
+          "reason": "Primary desktop study and play viewport"
+        },
+        {
+          "id": "mobile",
+          "level": "primary",
+          "mobile": true,
+          "inputs": ["touch"],
+          "hardware": [],
+          "orientation": "portrait",
+          "css": { "min": [360, 640], "sample": [390, 844], "max": [430, 932] },
+          "dpr": [2, 3],
+          "minimum": "5-layer flex layout, topbar <= 52px, zero horizontal overflow, 44-56px action buttons",
+          "fallback": "Scrollable move log accommodates shorter screens",
+          "reason": "Primary mobile portrait play viewport"
+        }
+      ]
+    }
+  ]
+}

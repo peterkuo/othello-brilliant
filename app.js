@@ -155,7 +155,7 @@ const OthelloApp = (() => {
     try {
       const payload = {
         schemaVersion: PREFS_SCHEMA_VERSION,
-        lang: langChoice || null,
+        lang: preferredLanguage,
         sound: Boolean(soundEnabled),
         theme: BOARD_THEMES[boardTheme] ? boardTheme : 'classic',
         aiLevel: Math.max(1, Math.min(6, Math.round(Number(aiLevel) || 4))),
@@ -179,7 +179,8 @@ const OthelloApp = (() => {
   }
 
   const savedPrefs = safeReadPrefs();
-  let langChoice = matchLanguage(new URLSearchParams(location.search).get('lang')) || savedPrefs.lang;
+  let preferredLanguage = savedPrefs.lang;
+  let langChoice = matchLanguage(new URLSearchParams(location.search).get('lang')) || preferredLanguage;
   let soundEnabled = savedPrefs.sound;
   let boardTheme = savedPrefs.theme;
   let bgTheme = savedPrefs.bgTheme || 'warm';
@@ -1896,6 +1897,7 @@ const OthelloApp = (() => {
   function bindEvents() {
     language.onchange = () => {
       langChoice = matchLanguage(language.value);
+      preferredLanguage = langChoice || null;
       try {
         if (langChoice) localStorage.setItem(LANG_KEY, langChoice);
         else localStorage.removeItem(LANG_KEY);

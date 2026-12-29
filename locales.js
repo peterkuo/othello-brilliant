@@ -4087,6 +4087,25 @@ function detectLanguage(preferences, language) {
   return matchLanguage(primary) || 'en';
 }
 
+// Short play labels after the base and game-specific locale layers.
+for (const [lang, labels] of Object.entries({
+  "ja": {"studyStartChip":"初手前"},
+  "ko": {"studyStartChip":"처음"},
+  "es": {"moveLogEmpty":"Sin jugadas","studyStartChip":"Inicio","evalDeep":"Profundo","evalFast":"Rápido","evalUltra":"Máximo","evalModeOff":"Mejor jugada","evalModePrefer":"!! Preferir brillantes","evalModeActive":"◇ Preparar ataque","evalModeRomantic":"⚠ Arriesgar"},
+  "pt": {"moveLogEmpty":"Sem lances","studyStartChip":"Início","evalDeep":"Profundo","evalFast":"Rápido","evalUltra":"Máximo","evalModeOff":"Melhor lance","evalModePrefer":"!! Preferir brilhantes","evalModeActive":"◇ Preparar ataque","evalModeRomantic":"⚠ Arriscar"},
+  "fr": {"moveLogEmpty":"Aucun coup joué","studyStartChip":"Début","evalDeep":"Profond","evalFast":"Rapide","evalUltra":"Maximum","evalModeOff":"Meilleur coup","evalModePrefer":"!! Coups brillants","evalModeActive":"◇ Préparation","evalModeRomantic":"⚠ Risqué"},
+  "de": {"moveLogEmpty":"Noch keine Züge","evalDeep":"Tief","evalFast":"Schnell","evalUltra":"Maximal","evalModeOff":"Bester Zug","evalModePrefer":"!! Glanzzüge","evalModeActive":"◇ Vorbereiten","evalModeRomantic":"⚠ Risiko"},
+  "it": {"moveLogEmpty":"Nessuna mossa","studyStartChip":"Inizio","lv3":"3 · Medio","evalDeep":"Profondo","evalFast":"Veloce","evalUltra":"Massimo","evalModeOff":"Mossa migliore","evalModePrefer":"!! Mosse brillanti","evalModeActive":"◇ Preparazione","evalModeRomantic":"⚠ Rischio"},
+  "ru": {"moveLogEmpty":"Ходов пока нет","studyStartChip":"Начало","evalDeep":"Глубоко","evalFast":"Быстро","evalUltra":"Максимум","evalModeOff":"Лучший ход","evalModePrefer":"!! Блестящие ходы","evalModeActive":"◇ Подготовка","evalModeRomantic":"⚠ Риск"},
+  "tr": {"moveLogEmpty":"Henüz hamle yok","studyStartChip":"Başlangıç","evalDeep":"Derin","evalFast":"Hızlı","evalUltra":"Maksimum","evalModeOff":"En iyi hamle","evalModePrefer":"!! Parlak hamle","evalModeActive":"◇ Hazırlık","evalModeRomantic":"⚠ Riskli"},
+  "ar": {"moveLogEmpty":"لا نقلات بعد","studyStartChip":"البداية","evalDeep":"عميق","evalFast":"سريع","evalUltra":"أقصى","evalModeOff":"أفضل نقلة","evalModePrefer":"!! تفضيل الإبداع","evalModeActive":"◇ تمهيد هجومي","evalModeRomantic":"⚠ مغامرة"},
+  "hi": {"moveLogEmpty":"अभी कोई चाल नहीं","studyStartChip":"शुरू","evalDeep":"गहरा","evalFast":"तेज़","evalUltra":"अधिकतम","evalModeOff":"सर्वश्रेष्ठ चाल","evalModePrefer":"!! शानदार चालें","evalModeActive":"◇ तैयारी","evalModeRomantic":"⚠ जोखिम","badgeAi":"कंप्यूटर से"},
+  "bn": {"moveLogEmpty":"এখনও চাল নেই","studyStartChip":"শুরু","evalDeep":"গভীর","evalFast":"দ্রুত","evalUltra":"সর্বোচ্চ","evalModeOff":"সেরা চাল","evalModePrefer":"!! চমৎকার চাল","evalModeActive":"◇ প্রস্তুতি","evalModeRomantic":"⚠ ঝুঁকি","badgeAi":"কম্পিউটারের বিরুদ্ধে"},
+  "id": {"moveLogEmpty":"Belum ada langkah","studyStartChip":"Awal","lv5":"5 · Ahli","evalDeep":"Dalam","evalFast":"Cepat","evalUltra":"Maksimal","evalModeOff":"Terbaik","evalModePrefer":"!! Utamakan brilian","evalModeActive":"◇ Persiapan","evalModeRomantic":"⚠ Berisiko","modeAi":"Lawan komputer","badgeAi":"Lawan komputer"},
+  "vi": {"moveLogEmpty":"Chưa có nước đi","studyStartChip":"Đầu","evalDeep":"Sâu","evalFast":"Nhanh","evalUltra":"Tối đa","evalModeOff":"Nước tốt nhất","evalModePrefer":"!! Ưu tiên nước hay","evalModeActive":"◇ Chuẩn bị","evalModeRomantic":"⚠ Mạo hiểm","badgeAi":"Đấu với máy"},
+  "th": {"moveLogEmpty":"ยังไม่มีการเดิน","studyStartChip":"เริ่ม","evalDeep":"ลึก","evalFast":"เร็ว","evalUltra":"สูงสุด","evalModeOff":"ตาที่ดีที่สุด","evalModePrefer":"!! เน้นตาเด็ด","evalModeActive":"◇ วางแผนรุก","evalModeRomantic":"⚠ เสี่ยง","badgeAi":"แข่งกับคอม"}
+})) Object.assign(messages[lang], labels);
+
 if (typeof module !== 'undefined' && module.exports) {
   module.exports = { messages, matchLanguage, detectLanguage };
 }

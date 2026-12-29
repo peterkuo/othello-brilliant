@@ -1,6 +1,15 @@
 import { readFileSync, writeFileSync } from 'node:fs';
-import { gzipSync } from 'node:zlib';
+import { gzipSync, gunzipSync } from 'node:zlib';
 import { pathToFileURL } from 'node:url';
+
+// Preserve the shipped gzip header across Node platforms. OS is informational
+// (byte 9); the existing offline bundles use 10. Check every compressed payload.
+function portableGzip(bytes, options) {
+  const packed = gzipSync(bytes, options);
+  packed[9] = 10;
+  if (!gunzipSync(packed).equals(bytes)) throw Error('Offline gzip round trip failed');
+  return packed;
+}
 
 const read = file => readFileSync(file, 'utf8').replaceAll('\r\n', '\n');
 
@@ -21,7 +30,7 @@ export function offlineHTML() {
   const workerJs = read('vendor/egaroucid/egaroucid-worker.js');
   if (/<\/script/i.test(egJs)) throw Error('Unsafe inline script in vendor/egaroucid/ai.js');
   if (/<\/script/i.test(workerJs)) throw Error('Unsafe inline script in vendor/egaroucid/egaroucid-worker.js');
-  const wasmGzB64 = gzipSync(readFileSync('vendor/egaroucid/ai.wasm'), { level: 9 }).toString('base64');
+  const wasmGzB64 = portableGzip(readFileSync('vendor/egaroucid/ai.wasm'), { level: 9 }).toString('base64');
   const embedScript = '<script>\nwindow.__OTHELLO_MASTER_EMBED__ = ' +
     JSON.stringify({ js: egJs, workerJs, wasmGzB64 }) + ';\n</script>';
 

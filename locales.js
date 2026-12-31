@@ -225,7 +225,8 @@ const messages = {
     "sparringAlertLabel": "Sparring !! alert & progressive hints",
     "sparringHintQuad": "Hint: look in the highlighted quadrant.",
     "sparringHintExact": "Brilliant square: {coord}",
-    "brilliantPlayedToast": "!! Brilliant move! AI switches to strongest defense."
+    "brilliantPlayedToast": "!! Brilliant move! AI switches to strongest defense.",
+    "feedback": "Report issue / suggestion / wish"
   },
   "zh-TW": {
     "bgThemeLabel": "護眼背景配色",
@@ -451,7 +452,8 @@ const messages = {
     "sparringAlertLabel": "陪練 !! 提醒與分級提示（預設關閉）",
     "sparringHintQuad": "提示：妙手位於標示象限內。",
     "sparringHintExact": "妙手落點：{coord}",
-    "brilliantPlayedToast": "!! 漂亮妙手！電腦切換最強防守考驗後續。"
+    "brilliantPlayedToast": "!! 漂亮妙手！電腦切換最強防守考驗後續。",
+    "feedback": "回報問題／建議／敲碗"
   },
   "zh-CN": {
     "bgThemeLabel": "护眼背景配色",
@@ -677,7 +679,8 @@ const messages = {
     "sparringAlertLabel": "陪练 !! 提醒与分级提示（默认关闭）",
     "sparringHintQuad": "提示：妙手位于标示象限内。",
     "sparringHintExact": "妙手落点：{coord}",
-    "brilliantPlayedToast": "!! 漂亮妙手！电脑切换最强防守考验后续。"
+    "brilliantPlayedToast": "!! 漂亮妙手！电脑切换最强防守考验后续。",
+    "feedback": "反馈问题／建议／许愿"
   },
   "ja": {
     "bgThemeLabel": "背景テーマ",
@@ -903,7 +906,8 @@ const messages = {
     "sparringAlertLabel": "スパーリング !! 通知・段階ヒント",
     "sparringHintQuad": "ヒント：ハイライト区域に注目。",
     "sparringHintExact": "妙手マス：{coord}",
-    "brilliantPlayedToast": "!! 妙手炸裂！AIが最強応手で検証します。"
+    "brilliantPlayedToast": "!! 妙手炸裂！AIが最強応手で検証します。",
+    "feedback": "不具合報告・ご提案・リクエスト"
   },
   "ko": {
     "bgThemeLabel": "배경 색상",
@@ -1129,7 +1133,8 @@ const messages = {
     "sparringAlertLabel": "스파링 !! 알림 및 단계 힌트",
     "sparringHintQuad": "힌트: 강조된 영역을 살펴보세요.",
     "sparringHintExact": "묘수 위치: {coord}",
-    "brilliantPlayedToast": "!! 멋진 묘수! AI가 최강 응수로 전환합니다."
+    "brilliantPlayedToast": "!! 멋진 묘수! AI가 최강 응수로 전환합니다.",
+    "feedback": "문제 신고 / 제안 / 새 앱 요청"
   },
   "es": {
     "bgThemeLabel": "Fondo de página",
@@ -1355,7 +1360,8 @@ const messages = {
     "sparringAlertLabel": "Sparring !! alert & progressive hints",
     "sparringHintQuad": "Hint: look in the highlighted quadrant.",
     "sparringHintExact": "Brilliant square: {coord}",
-    "brilliantPlayedToast": "!! Brilliant move! AI switches to strongest defense."
+    "brilliantPlayedToast": "!! Brilliant move! AI switches to strongest defense.",
+    "feedback": "Reportar problema / sugerencia / idea"
   },
   "pt": {
     "bgThemeLabel": "Fundo da página",
@@ -1581,7 +1587,8 @@ const messages = {
     "sparringAlertLabel": "Sparring !! alert & progressive hints",
     "sparringHintQuad": "Hint: look in the highlighted quadrant.",
     "sparringHintExact": "Brilliant square: {coord}",
-    "brilliantPlayedToast": "!! Brilliant move! AI switches to strongest defense."
+    "brilliantPlayedToast": "!! Brilliant move! AI switches to strongest defense.",
+    "feedback": "Relatar problema / sugestão / ideia"
   },
   "fr": {
     "bgThemeLabel": "Fond de page",
@@ -1807,7 +1814,8 @@ const messages = {
     "sparringAlertLabel": "Sparring !! alert & progressive hints",
     "sparringHintQuad": "Hint: look in the highlighted quadrant.",
     "sparringHintExact": "Brilliant square: {coord}",
-    "brilliantPlayedToast": "!! Brilliant move! AI switches to strongest defense."
+    "brilliantPlayedToast": "!! Brilliant move! AI switches to strongest defense.",
+    "feedback": "Signaler un bug / suggestion / idée"
   },
   "de": {
     "bgThemeLabel": "Seitenhintergrund",
@@ -2033,7 +2041,8 @@ const messages = {
     "sparringAlertLabel": "Sparring !! alert & progressive hints",
     "sparringHintQuad": "Hint: look in the highlighted quadrant.",
     "sparringHintExact": "Brilliant square: {coord}",
-    "brilliantPlayedToast": "!! Brilliant move! AI switches to strongest defense."
+    "brilliantPlayedToast": "!! Brilliant move! AI switches to strongest defense.",
+    "feedback": "Problem melden / Vorschlag / Wunsch"
   },
   "it": {
     "bgThemeLabel": "Sfondo pagina",
@@ -2259,7 +2268,8 @@ const messages = {
     "sparringAlertLabel": "Sparring !! alert & progressive hints",
     "sparringHintQuad": "Hint: look in the highlighted quadrant.",
     "sparringHintExact": "Brilliant square: {coord}",
-    "brilliantPlayedToast": "!! Brilliant move! AI switches to strongest defense."
+    "brilliantPlayedToast": "!! Brilliant move! AI switches to strongest defense.",
+    "feedback": "Segnala problema / suggerimento / idea"
   },
   "ru": {
     "bgThemeLabel": "Фон страницы",
@@ -2485,7 +2495,8 @@ const messages = {
     "sparringAlertLabel": "Sparring !! alert & progressive hints",
     "sparringHintQuad": "Hint: look in the highlighted quadrant.",
     "sparringHintExact": "Brilliant square: {coord}",
-    "brilliantPlayedToast": "!! Brilliant move! AI switches to strongest defense."
+    "brilliantPlayedToast": "!! Brilliant move! AI switches to strongest defense.",
+    "feedback": "Сообщить о проблеме / идея / пожелание"
   },
   "tr": {
     "bgThemeLabel": "Sayfa arka planı",
@@ -2711,7 +2722,8 @@ const messages = {
     "sparringAlertLabel": "Sparring !! alert & progressive hints",
     "sparringHintQuad": "Hint: look in the highlighted quadrant.",
     "sparringHintExact": "Brilliant square: {coord}",
-    "brilliantPlayedToast": "!! Brilliant move! AI switches to strongest defense."
+    "brilliantPlayedToast": "!! Brilliant move! AI switches to strongest defense.",
+    "feedback": "Sorun bildir / öneri / yeni uygulama isteği"
   },
   "ar": {
     "bgThemeLabel": "خلفية الصفحة",
@@ -2937,7 +2949,8 @@ const messages = {
     "sparringAlertLabel": "Sparring !! alert & progressive hints",
     "sparringHintQuad": "Hint: look in the highlighted quadrant.",
     "sparringHintExact": "Brilliant square: {coord}",
-    "brilliantPlayedToast": "!! Brilliant move! AI switches to strongest defense."
+    "brilliantPlayedToast": "!! Brilliant move! AI switches to strongest defense.",
+    "feedback": "الإبلاغ عن مشكلة / اقتراح / أمنية"
   },
   "hi": {
     "bgThemeLabel": "पृष्ठ पृष्ठभूमि",
@@ -3163,7 +3176,8 @@ const messages = {
     "sparringAlertLabel": "Sparring !! alert & progressive hints",
     "sparringHintQuad": "Hint: look in the highlighted quadrant.",
     "sparringHintExact": "Brilliant square: {coord}",
-    "brilliantPlayedToast": "!! Brilliant move! AI switches to strongest defense."
+    "brilliantPlayedToast": "!! Brilliant move! AI switches to strongest defense.",
+    "feedback": "समस्या रिपोर्ट / सुझाव / नए ऐप का अनुरोध"
   },
   "bn": {
     "bgThemeLabel": "পৃষ্ঠার পটভূমি",
@@ -3389,7 +3403,8 @@ const messages = {
     "sparringAlertLabel": "Sparring !! alert & progressive hints",
     "sparringHintQuad": "Hint: look in the highlighted quadrant.",
     "sparringHintExact": "Brilliant square: {coord}",
-    "brilliantPlayedToast": "!! Brilliant move! AI switches to strongest defense."
+    "brilliantPlayedToast": "!! Brilliant move! AI switches to strongest defense.",
+    "feedback": "সমস্যা জানান / পরামর্শ / নতুন অ্যাপের অনুরোধ"
   },
   "id": {
     "bgThemeLabel": "Latar halaman",
@@ -3615,7 +3630,8 @@ const messages = {
     "sparringAlertLabel": "Sparring !! alert & progressive hints",
     "sparringHintQuad": "Hint: look in the highlighted quadrant.",
     "sparringHintExact": "Brilliant square: {coord}",
-    "brilliantPlayedToast": "!! Brilliant move! AI switches to strongest defense."
+    "brilliantPlayedToast": "!! Brilliant move! AI switches to strongest defense.",
+    "feedback": "Laporkan masalah / saran / ide aplikasi"
   },
   "vi": {
     "bgThemeLabel": "Nền trang",
@@ -3841,7 +3857,8 @@ const messages = {
     "sparringAlertLabel": "Sparring !! alert & progressive hints",
     "sparringHintQuad": "Hint: look in the highlighted quadrant.",
     "sparringHintExact": "Brilliant square: {coord}",
-    "brilliantPlayedToast": "!! Brilliant move! AI switches to strongest defense."
+    "brilliantPlayedToast": "!! Brilliant move! AI switches to strongest defense.",
+    "feedback": "Báo lỗi / góp ý / đề xuất ứng dụng"
   },
   "th": {
     "bgThemeLabel": "สีพื้นหลังหน้า",
@@ -4067,7 +4084,8 @@ const messages = {
     "sparringAlertLabel": "Sparring !! alert & progressive hints",
     "sparringHintQuad": "Hint: look in the highlighted quadrant.",
     "sparringHintExact": "Brilliant square: {coord}",
-    "brilliantPlayedToast": "!! Brilliant move! AI switches to strongest defense."
+    "brilliantPlayedToast": "!! Brilliant move! AI switches to strongest defense.",
+    "feedback": "แจ้งปัญหา / ข้อเสนอแนะ / ขอแอปใหม่"
   }
 };
 
